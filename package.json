@@ -1,9 +1,9 @@
 {
   "name": "nexora-os-aero-2",
-  "version": "1.0.0",
-  "description": "NEXORA OS AERO 2 desktop shell prototype",
+  "version": "2.1.0",
+  "description": "NEXORA OS AERO 2.1 desktop shell",
   "main": "main.js",
-  "author": "PixelzGame Studio",
+  "author": "NEXORA SYSTEMS",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
@@ -15,8 +15,14 @@
   },
   "build": {
     "appId": "studio.pixelzgame.nexora",
-    "productName": "NEXORA OS AERO 2",
-    "directories": { "output": "release" },
-    "win": { "target": "nsis" }
+    "productName": "NEXORA OS AERO 2.1",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis",
+      "publisherName": "NEXORA SYSTEMS"
+    },
+    "copyright": "Copyright © 2026 NEXORA SYSTEMS"
   }
 }

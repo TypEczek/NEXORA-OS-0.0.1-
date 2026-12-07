@@ -1,25 +1,26 @@
-NEXORA OS AERO 2 — wersja 1.0 (desktop prototype)
-Autor: PixelzGame Studio
+NEXORA OS AERO 2.1
+Wydawca: NEXORA SYSTEMS
 
-WYMAGANIA
-- Windows 10 lub Windows 11
-- Node.js w wersji LTS (npm jest instalowany razem z Node.js)
-- Połączenie z internetem przy pierwszej instalacji zależności
+WYMAGANIA DO BUDOWANIA:
+- Node.js 20 lub nowszy
+- Windows 10/11 (do uruchomienia instalatora)
 
-URUCHOMIENIE
-1. Rozpakuj ZIP do zwykłego folderu.
-2. Zainstaluj Node.js LTS z https://nodejs.org/
-3. Otwórz folder NEXORA_OS_AERO_2_1.0.
-4. Kliknij pasek adresu Eksploratora, wpisz cmd i naciśnij Enter.
-5. Wpisz kolejno:
-   npm install
-   npm start
+URUCHOMIENIE DEWELOPERSKIE:
+1. npm install
+2. npm start
 
-ZBUDOWANIE INSTALATORA EXE
-Po poprawnym uruchomieniu projektu wpisz:
-   npm run build
-Instalator pojawi się w folderze release.
+BUDOWANIE INSTALATORA WINDOWS:
+1. npm install
+2. npm run build -- --publish never
+Wynik znajdziesz w folderze release.
 
-UWAGI
-To jest działający prototyp desktopowego środowiska/powłoki, a nie niezależny system operacyjny ani zamiennik Windows.
-Aplikacje Komputer, Pliki, Panel sterowania i O systemie są demonstracyjnymi ekranami. W tej wersji nie zarządzają rzeczywistymi plikami ani ustawieniami Windows.
+FUNKCJE 2.1:
+- Menu Start z wyszukiwaniem aplikacji
+- Okna: zamykanie, minimalizowanie, maksymalizowanie, przeciąganie
+- Pasek zadań i zegar
+- Personalizacja motywu i koloru tła pulpitu
+- Notatnik z otwieraniem i zapisywaniem plików tekstowych
+- Informacje o systemie, procesorze i pamięci RAM
+- Wylogowanie do ekranu powitalnego i zamknięcie aplikacji
+
+NEXORA OS jest środowiskiem desktopowym działającym jako aplikacja Windows, a nie samodzielnym systemem operacyjnym.
